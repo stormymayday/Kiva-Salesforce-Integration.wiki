@@ -1,1 +1,1 @@
-# Class KivaPostLoanDraft
+The KivaPostLoanDraft class.
