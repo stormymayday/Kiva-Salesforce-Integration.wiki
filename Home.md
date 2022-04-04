@@ -3,7 +3,7 @@
 ## Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
-| KivaPostLoanDraft |   |
+| [KivaPostLoanDraft](KivaPostLoanDraft) |   |
 | KivaPostLoanJournals |       |
 | KivaPostLoanRepayments |  |
 | KivaGetLoans |  |
