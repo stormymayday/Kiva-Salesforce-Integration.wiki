@@ -3,7 +3,7 @@
 ## Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
-| [KivaPostLoanDraft](KivaPostLoanDraft) | @InvocableMethod(label='POSTKivaLoanDraft' description='Make callout to PA2 on selected Kiva Loan Drafts.' category= 'Kiva Loan')  |
+| [KivaPostLoanDraft](KivaPostLoanDraft) |InvocableMethod to make callout to PA2 on selected Kiva Loan Drafts|
 | [KivaPostLoanJournals](KivaPostLoanJournals) |       |
 | [KivaPostLoanRepayments](KivaPostLoanRepayments) |  |
 | [KivaGetLoans](KivaGetLoans) |  |
