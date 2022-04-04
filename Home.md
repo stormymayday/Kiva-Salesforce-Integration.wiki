@@ -2,7 +2,7 @@
 ## Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
-| [KivaPostLoanDraft](KivaPostLoanDraft) |Invocable Method to make callout to PA2 on selected Kiva Loan Drafts|
+| <h3>[KivaPostLoanDraft](KivaPostLoanDraft)</h3> |Invocable Method to make callout to PA2 on selected Kiva Loan Drafts|
 | [KivaPostLoanJournals](KivaPostLoanJournals) |       |
 | [KivaPostLoanRepayments](KivaPostLoanRepayments) |  |
 | [KivaGetLoans](KivaGetLoans) |  |
