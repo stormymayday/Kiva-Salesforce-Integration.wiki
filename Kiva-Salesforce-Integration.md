@@ -1,5 +1,3 @@
-# Kiva Salesforce Integration
-
 ## Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
