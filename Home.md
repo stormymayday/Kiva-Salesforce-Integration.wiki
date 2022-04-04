@@ -1,9 +1,9 @@
 # Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
-| <h3>[KivaPostLoanDraft](KivaPostLoanDraft)</h3> ||
-| <h3>[KivaPostLoanJournals](KivaPostLoanJournals)</h3> |       |
-| <h3>[KivaPostLoanRepayments](KivaPostLoanRepayments)</h3> |  |
+| <h4>[KivaPostLoanDraft](KivaPostLoanDraft)</h4> ||
+| <h5>[KivaPostLoanJournals](KivaPostLoanJournals)</h5> |       |
+| <h6>[KivaPostLoanRepayments](KivaPostLoanRepayments)</h6> |  |
 | <h3>[KivaGetLoans](KivaGetLoans)</h3> |  |
 | <h3>[KivaGetAccessToken](KivaGetAccessToken)</h3> |  |
 | <h3>[KivaTest](KivaTest)</h3> |  |
