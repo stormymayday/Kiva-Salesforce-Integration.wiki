@@ -5,8 +5,8 @@
 |----------|:-------------:|
 | [KivaPostLoanDraft](KivaPostLoanDraft) |   |
 | [KivaPostLoanJournals](KivaPostLoanJournals) |       |
-| KivaPostLoanRepayments |  |
-| KivaGetLoans |  |
-| KivaGetAccessToken |  |
-| KivaTest |  |
-| KivaAPIMockTest |  |
+| [KivaPostLoanRepayments](KivaPostLoanRepayments) |  |
+| [KivaGetLoans](KivaGetLoans) |  |
+| [KivaGetAccessToken](KivaGetAccessToken) |  |
+| [KivaTest](KivaTest) |  |
+| [KivaAPIMockTest](KivaAPIMockTest) |  |
