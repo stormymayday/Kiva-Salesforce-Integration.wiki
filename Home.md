@@ -1,5 +1,4 @@
-# Kiva Salesforce Integration 
-## Class Summary
+# Class Summary
 | Class   |      Description      |
 |----------|:-------------:|
 | <h3>[KivaPostLoanDraft](KivaPostLoanDraft)</h3> ||
