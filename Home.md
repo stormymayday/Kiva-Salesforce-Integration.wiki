@@ -4,7 +4,7 @@
 | Class   |      Description      |
 |----------|:-------------:|
 | [KivaPostLoanDraft](KivaPostLoanDraft) |   |
-| KivaPostLoanJournals |       |
+| [KivaPostLoanJournals](KivaPostLoanJournals) |       |
 | KivaPostLoanRepayments |  |
 | KivaGetLoans |  |
 | KivaGetAccessToken |  |
