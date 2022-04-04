@@ -9,3 +9,4 @@
 | [KivaGetAccessToken](KivaGetAccessToken) |  |
 | [KivaTest](KivaTest) |  |
 | [KivaAPIMockTest](KivaAPIMockTest) |  |
+| [KivaJSON2Apex](KivaJSON2Apex) | |
