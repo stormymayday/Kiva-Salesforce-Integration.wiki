@@ -27,4 +27,7 @@ Method for forming JSON string for Kiva Loan Draft
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables `KivaLoanDrafts` & `CountryLabel`.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+### Invocable Variables
+`KivaLoanDrafts` List of Kiva Loan IDs
+`CountryLabel` String
