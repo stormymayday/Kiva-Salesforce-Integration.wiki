@@ -28,4 +28,7 @@ lorem.
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables `RepayingKivaLoans` & `CountryLabel`.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+### Invocable Variables
+`RepayingKivaLoans` List of Kiva Loan IDs <br>
+`CountryLabel` String
