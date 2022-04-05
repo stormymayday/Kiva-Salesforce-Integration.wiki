@@ -22,10 +22,16 @@ Method for forming JSON string for Kiva Loan Draft
 # Inner Classes
 ## `WrapperRepayments`
 ### Description
-lorem.
+A wrapper class that converts a list of Kiva Loan Repayments objects into JSON.
+### Attributes
+`user_id` String <br>
+`List<WrapperLoanRepayments> repayments` <br>
 ## `WrapperLoanRepayments`
 ### Description
-lorem.
+A wrapper class that converts a Kiva Loan Repayment object into JSON.
+### Attributes
+`amount` Decimal <br>
+`loan_id` String <br>
 ## `InputResource`
 ### Description
 An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
