@@ -34,7 +34,7 @@ A wrapper class that converts a Kiva Loan Repayment object into JSON.
 `loan_id` String <br>
 ## `InputResource`
 ### Description
-An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters with the help of Invocable Variables.
 ### Invocable Variables
 `RepayingKivaLoans` List of Kiva Loan IDs <br>
 `CountryLabel` String
