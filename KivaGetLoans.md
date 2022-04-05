@@ -13,7 +13,7 @@ Invocable Method for getting Kiva Loans from PA2.
 # Inner Classes
 ## `InputResource`
 ### Description
-An inner class that allows the `GET` Method to be Invocable while having multiple parameters.
+An inner class that allows the `GET` Method to be Invocable while having multiple parameters with the help of Invocable Variables.
 ### Invocable Variables
 `limitValue` String<br>
 `offsetValue` String<br>
