@@ -28,4 +28,7 @@ lorem.
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables `JournalsForPosting` & `CountryLabel`.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+### Invocable Variables
+`JournalsForPosting` List of Kiva Journal IDs <br>
+`CountryLabel` String
