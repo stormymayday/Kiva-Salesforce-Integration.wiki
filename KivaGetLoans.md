@@ -13,4 +13,4 @@ Invocable Method for getting Kiva Loans from PA2.
 # Inner Classes
 ## `InputResource`
 ### Description
-Invocable Variables limitValue, offsetValue, statusValue, queryValue & CountryLabel.
+Invocable Variables `limitValue`, `offsetValue`, `statusValue`, `queryValue` & `CountryLabel`.
