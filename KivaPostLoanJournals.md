@@ -22,10 +22,20 @@ Method for forming JSON string for Kiva Loan Journals
 # Inner Classes
 ## `WrapperJournals`
 ### Description
-lorem.
+A wrapper class that converts Kiva Loan object into JSON which also includes lists of related Kiva Loan Participants and Transactions..
 ## `WrapperClientJournals`
 ### Description
 lorem.
+
+## Description
+A wrapper class that converts Kiva Loan object into JSON which also includes lists of related Kiva Loan Participants and Transactions.
+## `WrapperKivaLoanParticipation`
+### Description
+A wrapper class that converts Kiva Loan Participantion object into JSON.
+## `WrapperKivaTransactions`
+### Description
+A wrapper class that converts Kiva Transaction object into JSON.
+
 ## `InputResource`
 ### Description
 An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
