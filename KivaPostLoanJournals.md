@@ -28,4 +28,4 @@ lorem.
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables JournalsForPosting & CountryLabel.
+Invocable Variables `JournalsForPosting` & `CountryLabel`.
