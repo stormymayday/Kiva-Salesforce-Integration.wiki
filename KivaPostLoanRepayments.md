@@ -28,4 +28,4 @@ lorem.
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables RepayingKivaLoans & CountryLabel.
+Invocable Variables `RepayingKivaLoans` & `CountryLabel`.
