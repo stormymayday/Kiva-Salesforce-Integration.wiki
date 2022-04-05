@@ -61,7 +61,7 @@ A wrapper class that converts Kiva Transaction object into JSON.
 `principal` Decimal <br>
 ## `InputResource`
 ### Description
-An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters with the help of Invocable Variables.
 ### Invocable Variables
 `KivaLoanDrafts` List of Kiva Loan IDs <br>
 `CountryLabel` String
