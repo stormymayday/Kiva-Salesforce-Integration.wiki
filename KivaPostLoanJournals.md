@@ -16,9 +16,7 @@ Method for forming JSON string for Kiva Loan Journals
 ### Modifier & Type
 `static String`
 ### Parameters
-`Kiva_Loan__c ThisKivaLoan` <br>
-`List<Kiva_Loan_Participation__c> KLPin` <br>
-`List<Kiva_Transaction__c> KTin`
+`List<Id> JournalIds` <br>
 ### Returns
 `String KivaJournalsJSONresult`
 # Inner Classes
