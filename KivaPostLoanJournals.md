@@ -23,9 +23,17 @@ Method for forming JSON string for Kiva Loan Journals
 ## `WrapperJournals`
 ### Description
 A wrapper class that converts a list of Kiva Journal objects into JSON.
+### Attributes
+`List<WrapperClientJournals> clientJournals` <br>
 ## `WrapperClientJournals`
 ### Description
 A wrapper class that converts Kiva Journal object into JSON.
+### Attributes
+`body` String <br>
+`image_url` String <br>
+`internal_client_id` String <br>
+`internal_loan_id` String <br>
+`subject` String <br>
 ## `InputResource`
 ### Description
 An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
