@@ -36,7 +36,7 @@ A wrapper class that converts Kiva Journal object into JSON.
 `subject` String <br>
 ## `InputResource`
 ### Description
-An inner class that allows the `POST` Method to be Invocable while having multiple parameters.
+An inner class that allows the `POST` Method to be Invocable while having multiple parameters with the help of Invocable Variables.
 ### Invocable Variables
 `JournalsForPosting` List of Kiva Journal IDs <br>
 `CountryLabel` String
