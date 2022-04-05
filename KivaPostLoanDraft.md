@@ -62,7 +62,7 @@ A wrapper class that converts Kiva Transaction object into JSON.
 ## `InputResource`
 ### Description
 An inner class that allows the `POST` Method to be Invocable while having multiple parameters. <br>
-This is achieved by storing the parameters in the `Invocable Variables` of the `InputResource` class, an instance of which in turn is used as a parameter.
+This is achieved by storing the parameters in the `Invocable Variables` of the `InputResource` class, an instance of which in turn is used as a parameter of the `POST` method.
 ### Invocable Variables
 `KivaLoanDrafts` List of Kiva Loan IDs <br>
 `CountryLabel` String
