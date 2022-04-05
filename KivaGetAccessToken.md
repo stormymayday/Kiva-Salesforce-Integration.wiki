@@ -1,1 +1,1 @@
-# Class KivaGetAccessToken
+The KivaGetAccessToken class is used for obtaining Access Token. It returns a map that needs to be deserialized.
