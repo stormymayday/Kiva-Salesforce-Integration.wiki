@@ -27,4 +27,4 @@ Method for forming JSON string for Kiva Loan Draft
 lorem.
 ## `InputResource`
 ### Description
-Invocable Variables KivaLoanDrafts & CountryLabel.
+Invocable Variables `KivaLoanDrafts` & `CountryLabel`.
